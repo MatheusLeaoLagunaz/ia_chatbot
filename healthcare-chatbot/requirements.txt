@@ -1,3 +1,5 @@
 scikit-learn
 pandas
 pyttsx3
+chromadb
+sentence-transformers
